@@ -1,0 +1,5 @@
+.env
+bench
+!internal/bench
+data/
+results/
